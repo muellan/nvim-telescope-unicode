@@ -24,7 +24,7 @@ hex, and the glyph itself, so `grinning`, `1f600`, `U+1F600` and pasting `😀` 
 
 ```lua
 {
-  "nvim-telescope/telescope.nvim",
+  "muellan/nvim-telescope-unicode",
   dependencies = { "nvim-lua/plenary.nvim" },
   config = function()
     require("telescope").load_extension("unicode")
